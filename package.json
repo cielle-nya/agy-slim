@@ -1,0 +1,45 @@
+{
+  "name": "agy-slim",
+  "version": "0.1.0",
+  "description": "Antigravity CLI Slim Toolkit - zero-dependency MCP batch reader, 2ms POSIX hooks, slim agent templates and tool-schema auditor for Node 22+.",
+  "type": "module",
+  "license": "MIT",
+  "author": "cielle-nya",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cielle-nya/agy-slim.git"
+  },
+  "homepage": "https://github.com/cielle-nya/agy-slim#readme",
+  "bugs": "https://github.com/cielle-nya/agy-slim/issues",
+  "keywords": [
+    "antigravity",
+    "mcp",
+    "agent",
+    "cli",
+    "token-slim",
+    "hooks"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "agy-slim": "./bin/agy-slim.mjs"
+  },
+  "exports": {
+    ".": "./lib/tool-audit.mjs",
+    "./mcp": "./mcp/slim-fs-mcp.mjs",
+    "./audit": "./lib/tool-audit.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "mcp",
+    "hooks",
+    "agents",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/agy-slim.test.mjs"
+  }
+}
